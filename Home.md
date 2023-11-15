@@ -1,1 +1,1 @@
-Welcome to the [Targeted Visitors](https://t.ly/S5069) wiki!
+Welcome to the T-V wiki!
